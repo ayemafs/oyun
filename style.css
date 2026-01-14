@@ -1,0 +1,68 @@
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: #1a252f; 
+    color: white; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Giriş Ekranı Ortalaması */
+#login-screen {
+    text-align: center;
+}
+
+#login-screen h1 { font-size: 3rem; margin-bottom: 20px; }
+input { padding: 12px; font-size: 18px; border-radius: 8px; border: none; text-align: center; width: 250px; }
+button { padding: 12px 25px; background: #27ae60; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; transition: 0.3s; margin-top: 10px; }
+button:hover { transform: scale(1.05); background: #2ecc71; }
+
+#game-screen { width: 95%; max-width: 1200px; display: flex; flex-direction: column; gap: 30px; text-align: center; }
+
+.top-section { display: flex; justify-content: space-around; align-items: flex-start; width: 100%; gap: 20px; }
+.user-container, .cpu-container { flex: 1; display: flex; flex-direction: column; align-items: center; }
+
+.vs-text { font-size: 50px; font-weight: bold; color: #e74c3c; align-self: center; margin-top: 50px; }
+
+.user-choices { display: flex; gap: 15px; margin-top: 15px; }
+.choice-item { cursor: pointer; transition: 0.3s; font-size: 14px; }
+.choice-item img { width: 80px; height: 80px; object-fit: contain; }
+.choice-item:hover { transform: translateY(-5px); color: #f1c40f; }
+
+.cpu-display { font-size: 60px; margin-top: 15px; min-height: 100px; display: flex; align-items: center; justify-content: center; }
+.cpu-display img { width: 80px; height: 80px; object-fit: contain; }
+
+/* Geçmiş Tablosu Düzeni */
+.history-side { width: 250px; background: rgba(0, 0, 0, 0.4); border-radius: 12px; padding: 15px; border: 1px solid rgba(255,255,255,0.1); }
+.history-title { text-align: center; margin-top: 0; color: #f1c40f; font-size: 18px; letter-spacing: 2px; }
+.history-table-wrapper { max-height: 250px; overflow-y: auto; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: center; padding: 10px 5px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+th { color: #f1c40f; border-bottom: 2px solid #444; }
+
+/* FOTOĞRAFI YAZININ ÜSTÜNDE VE ORTADA TUTAN KISIM */
+.status-section { min-height: 350px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#round-result { font-size: 28px; color: #f1c40f; margin-bottom: 20px; }
+
+#final-result-area {
+    display: flex;
+    flex-direction: column; /* Üst üste dizme */
+    align-items: center;    /* Yatayda ortalama */
+    justify-content: center;
+    width: 100%;
+}
+
+#final-image { 
+    width: 200px; 
+    border-radius: 15px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4); 
+    margin-bottom: 20px; /* Alttaki yazı ile boşluk */
+}
+
+#final-subtext { font-size: 24px; font-weight: bold; margin: 0; }
+
+.score-footer { border-top: 2px solid rgba(255,255,255,0.1); padding-top: 20px; }
+.score-table { display: flex; justify-content: center; gap: 100px; }
+.points { font-size: 45px; font-weight: bold; color: #2ecc71; }

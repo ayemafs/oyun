@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taş Kağıt Makas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <h1>Taş Kağıt Makas</h1>
+        <input type="text" id="username-input" placeholder="Adını yaz kanka...">
+        <br><br>
+        <button onclick="startGame()">Oyunu Başlat</button>
+    </div>
+
+    <div id="game-screen" style="display: none;">
+        <div class="top-section">
+            <div class="user-container">
+                <h3 id="display-name">Kullanıcı</h3>
+                <div class="user-choices">
+                    <div class="choice-item" onclick="play('tas')">
+                        <img src="tas.png" alt="Taş"><br>Taş
+                    </div>
+                    <div class="choice-item" onclick="play('kagit')">
+                        <img src="kagit.png" alt="Kağıt"><br>Kağıt
+                    </div>
+                    <div class="choice-item" onclick="play('makas')">
+                        <img src="makas.png" alt="Makas"><br>Makas
+                    </div>
+                </div>
+            </div>
+
+            <div class="vs-text">VS</div>
+
+            <div class="cpu-container">
+                <h3>Bilgisayar</h3>
+                <div id="cpu-selection-box" class="cpu-display">?</div>
+            </div>
+
+            <div class="history-side">
+                <h3 class="history-title">GEÇMİŞ</h3>
+                <div class="history-table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="text-transform: uppercase;">SEN</th>
+                                <th id="history-cpu-header">CPU</th>
+                                <th>SONUÇ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="status-section">
+            <h2 id="round-result">Hamleni Yap!</h2>
+            
+            <div id="final-result-area" style="display:none;">
+                <img id="final-image" src="" alt="Sonuç Görseli">
+                <p id="final-subtext"></p>
+            </div>
+            
+            <button id="reset-btn" style="display:none;" onclick="resetGame()">Yeniden Dene</button>
+        </div>
+
+        <div class="score-footer">
+            <h2 class="score-title">SKOR</h2>
+            <div class="score-table">
+                <div class="score-box">
+                    <span id="label-user">Sen</span><br>
+                    <span id="user-score" class="points">0</span>
+                </div>
+                <div class="score-box">
+                    <span>Bilgisayar</span><br>
+                    <span id="cpu-score" class="points">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
